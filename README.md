@@ -4,7 +4,7 @@
 
 This project applies deep learning and transfer learning to classify tomato leaf images into three categories:
 
-- Healthy
+- Healthy.
 - Early Blight
 - Late Blight
 
